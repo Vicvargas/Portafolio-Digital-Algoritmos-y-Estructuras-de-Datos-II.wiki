@@ -12,7 +12,7 @@ Un diagrama de casos de uso captura el comportamiento de un sistema, subsistema,
 
 ![](https://www.researchgate.net/profile/Santiago_Linares/publication/270274910/figure/fig1/AS:295052099244041@1447357311000/Diagrama-de-Casos-de-Uso.png)
 
-![](https://www.seas.es/blog/wp-content/uploads/imagecache/screenshot184.png)
+![](https://image.slidesharecdn.com/5-141216074042-conversion-gate02/95/use-case-diagram-12-638.jpg?cb=1418715767)
 
 
 
