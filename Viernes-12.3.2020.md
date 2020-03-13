@@ -14,3 +14,6 @@ Un diagrama de casos de uso captura el comportamiento de un sistema, subsistema,
 
 ![](https://www.seas.es/blog/wp-content/uploads/imagecache/screenshot184.png)
 
+
+
+
