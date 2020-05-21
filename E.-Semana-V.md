@@ -12,7 +12,6 @@ Depende del lenguaje: 1 byte, 2 bytes, 4 bytes... Los que equivalgan a un entero
 
 
 
-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
 
 **13/03**
 
