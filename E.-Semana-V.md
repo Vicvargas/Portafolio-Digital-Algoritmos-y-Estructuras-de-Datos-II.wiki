@@ -10,6 +10,10 @@ Hay muchas cosas que solo se pueden hacer con punteros. Cuando una variable se c
 
 Depende del lenguaje: 1 byte, 2 bytes, 4 bytes... Los que equivalgan a un entero en lenguaje.
 
+
+
+-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-
+
 **13/03**
 
 
