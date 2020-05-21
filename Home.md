@@ -1,1 +1,1 @@
-Welcome to the PortafolioDigital2 wiki!
+Esta Wiki será la bitácora donde se describan las actividades realizadas y los contenidos vistos a lo largo del curso "Algoritmos y Estructuras de Datos II" de la carrera Ingeniería en Computadores del Instituto Tecnológico de Costa Rica durante el segundo semestre del 2020.
