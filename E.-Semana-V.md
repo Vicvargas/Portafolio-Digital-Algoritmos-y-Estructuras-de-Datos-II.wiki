@@ -139,7 +139,7 @@ La variable no crece dinámicamente.
 ![](https://image.slidesharecdn.com/functionswithheapandstack-140328021940-phpapp02/95/functions-with-heap-and-stack-25-638.jpg?cb=1395977550)
 
 
-**Punteros** ☠ 
+**Punteros**  
 
 Hay muchas cosas que solo se pueden hacer con punteros. Cuando una variable se crea, se le asigna memoria a ésta. El puntero no almacena el valor de la variable, sino que solo la apunta. Almacena una referencia a otro valor, o sea, almacena la dirección de memoria de un valor en memoria.
 
